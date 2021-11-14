@@ -1,2 +1,2 @@
 Welcome to the IPTAssignment2 wiki!
-My name is still Ruba Waqar.ruba 
+My name is still Ruba Waqar.ruby
